@@ -1,3 +1,11 @@
+# Archived: see my newer related work
+
+* [astro-huge-doc](https://github.com/MicroWebStacks/astro-huge-doc): turns Markdown repositories of any size into a documentation website
+* [content-structure](https://github.com/MicroWebStacks/content-structure): parses Markdown into SQLite tables, now maintained [inside astro-huge-doc](https://github.com/MicroWebStacks/astro-huge-doc/tree/main/packages/content-structure)
+* [evidence-engine](https://github.com/VectorMind/evidence-engine): local document parsing with text, semantic and hybrid search (experimental)
+
+This repository is a prototype from 2024 and is no longer maintained.
+
 # Markdown RAG Services
 Markdown Retrieval Augmented Generation Services.
 
